@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valentine's Day Message</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div id="form-section" class="form-section">
+            <div class="hearts">❤️</div>
+            <h1>Happy Valentine's Day! 💕</h1>
+            <p class="subtitle">Enter your name to receive a special message</p>
+            
+            <form id="valentineForm">
+                <div class="form-group">
+                    <input 
+                        type="text" 
+                        id="nameInput" 
+                        placeholder="Enter your name..." 
+                        required
+                        maxlength="50"
+                    >
+                </div>
+                <button type="submit" class="btn">Send My Name 💌</button>
+            </form>
+            
+            <div id="error-message" class="error-message"></div>
+        </div>
+
+        <div id="message-section" class="message-section hidden">
+            <div class="message-content">
+                <div class="hearts">💕</div>
+                <h2>Dear <span id="visitor-name"></span>,</h2>
+                
+                <div class="button-group">
+                    <button id="translateBtn" class="translate-btn">🌐 Translate to Arabic</button>
+                </div>
+
+                <div id="love-letter-en" class="love-letter">
+                    <p>To the one reading this on Valentine's Day,</p>
+                    
+                    <p>If today feels quieter than it looks in the movies… I want you to stay here for a second. Don't scroll away. Don't laugh it off. Just breathe with me.</p>
+                    
+                    <p>You are not behind. You are not forgotten. And you are definitely not the only one sitting with a heart that feels a little tender today.</p>
+                    
+                    <p>Valentine's Day has a loud way of making love look like it only counts if it's wrapped in roses and posted online. But there is another kind of love happening right now — softer, invisible, just as real. It's in the way you keep going. In the way you care for people even when no one claps for it. In the way your heart is still open, even after everything it has learned.</p>
+                    
+                    <p>That is not emptiness. That is courage.</p>
+                    
+                    <p>Some of us are waiting. Some of us are healing. Some of us are learning how to love ourselves without rushing the process. And some of us are simply here, holding a quiet hope that one day someone will look at us and say, "I'm glad I found you."</p>
+                    
+                    <p>If that hasn't happened yet, it doesn't mean it never will. It just means your story is still unfolding. The best chapters are not always the loudest ones — sometimes they're the ones written slowly, carefully, in ink that doesn't fade.</p>
+                    
+                    <p>Tonight, if your hands are empty, let them rest. They are not empty because you failed. They are empty because they are still meant to hold something beautiful. And until then, they can hold you. Treat yourself gently. Speak to yourself the way you would speak to someone you love deeply.</p>
+                    
+                    <p>Because whether someone else says it today or not, it is true:</p>
+                    
+                    <p>You are worthy of love that stays. You are worthy of being chosen. You are worthy exactly as you are, right now.</p>
+                    
+                    <p>And if this Valentine's Day feels like a small ache in your chest, let it be a reminder that your heart is alive, capable, and waiting — not broken, not late, not wrong.</p>
+                    
+                    <p>Just human.</p>
+                    
+                    <p>And you are not alone here.</p>
+                    
+                    <p>Not today. Not in this feeling. Not in this world.</p>
+                    
+                    <p class="signature">With warmth,<br>💝<br>Someone who understands</p>
+                </div>
+
+                <div id="love-letter-ar" class="love-letter hidden" dir="rtl">
+                    <p>إلى من يقرأ هذا في عيد الحب،</p>
+                    
+                    <p>إذا شعرت اليوم بهدوء أكثر مما يبدو في الأفلام... أريدك أن تبقى هنا للحظة واحدة. لا تتمرر. لا تضحك عليه. فقط تنفس معي.</p>
+                    
+                    <p>أنت لست متخلفاً. أنت لم تُنسَ. وأنت بالتأكيد لست الوحيد الذي يجلس مع قلب يشعر بقليل من الرقة في هذا اليوم.</p>
+                    
+                    <p>لعيد الحب طريقة صاخبة في جعل الحب يبدو وكأنه لا يعتبر إلا إذا كان ملفوفاً بالورود ومنشوراً على الإنترنت. لكن هناك نوع آخر من الحب يحدث الآن — أكثر نعومة، غير مرئي، حقيقي تماماً. إنه في الطريقة التي تواصل بها التقدم. في الطريقة التي تعتني بها بالناس حتى عندما لا يصفق لك أحد. في الطريقة التي لا تزال قلبك مفتوحة، حتى بعد كل ما تعلمته.</p>
+                    
+                    <p>هذا ليس فراغاً. هذا شجاعة.</p>
+                    
+                    <p>بعضنا ينتظر. بعضنا يشفى. بعضنا يتعلم كيفية يحب نفسه دون الاستعجال بالعملية. وبعضنا ببساطة هنا، يحمل أملاً هادئاً بأن يأتي يوم ما ينظر فيه شخص ما إليك ويقول، "أنا سعيد بأنني وجدتك."</p>
+                    
+                    <p>إذا لم يحدث هذا حتى الآن، فهذا لا يعني أنه لن يحدث أبداً. هذا يعني فقط أن قصتك لا تزال تتكشف. أفضل الفصول ليست دائماً الأعلى صوتاً — أحياناً تكون الفصول المكتوبة ببطء، بعناية، بحبر لا يتلاشى.</p>
+                    
+                    <p>الليلة، إذا كانت يداك فارغة، دعهما تستريحان. إنهما ليستا فارغتين لأنك فشلت. إنهما فارغتان لأنهما لا تزالان مقدر لهما أن تحمل شيئاً جميلاً. وحتى ذلك الحين، يمكنهما أن تحملك. عامل نفسك بلطف. تحدث إلى نفسك بالطريقة التي ستتحدث بها إلى شخص تحبه بعمق.</p>
+                    
+                    <p>لأنه سواء قال لك أحد هذا اليوم أم لا، فإنه صحيح:</p>
+                    
+                    <p>أنت جدير بالحب الذي يبقى. أنت جدير بأن تختار. أنت جدير تماماً كما أنت، الآن.</p>
+                    
+                    <p>وإذا شعرت في عيد الحب هذا بألم صغير في صدرك، فدع ذلك بمثابة تذكير بأن قلبك حي، قادر، وينتظر — ليس مكسوراً، ليس متأخراً، ليس خاطئاً.</p>
+                    
+                    <p>مجرد إنسان.</p>
+                    
+                    <p>وأنت لست وحيداً هنا.</p>
+                    
+                    <p>ليس اليوم. ليس في هذا الشعور. ليس في هذا العالم.</p>
+                    
+                    <p class="signature">بكل دفء،<br>💝<br>شخص يفهم</p>
+                </div>
+
+                <button id="newMessageBtn" class="btn">Send Another Message</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Floating hearts animation -->
+    <div class="floating-hearts">
+        <div class="heart">❤️</div>
+        <div class="heart">💕</div>
+        <div class="heart">💗</div>
+        <div class="heart">💓</div>
+        <div class="heart">💞</div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
